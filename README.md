@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sagir Ansari</h1>
-<h3 align="center" ></h3>BCA Graduate | Aspiring Frontend Developer</h3>
+<h3 align="center">BCA Graduate | Aspiring Frontend Developer</h3>
 
 <p align="center"> 
 📧 sagiransari33@gmail.com | 📍 India 
